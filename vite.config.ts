@@ -1,17 +1,15 @@
-import { defineConfig } from 'vite';
+import path from 'node:path';
 import uni from '@dcloudio/vite-plugin-uni';
-import path from 'path';
 import tailwindcss from '@tailwindcss/postcss';
-import AutoImport from "unplugin-auto-import/vite"
-import Components from "unplugin-vue-components/vite"
+import AutoImport from 'unplugin-auto-import/vite';
+import Components from 'unplugin-vue-components/vite';
+import { defineConfig } from 'vite';
 
 // https://vitejs.dev/config/
 export default defineConfig({
 	css: {
 		postcss: {
-			plugins: [
-				tailwindcss(),
-			],
+			plugins: [tailwindcss()],
 		},
 	},
 	plugins: [
@@ -24,7 +22,7 @@ export default defineConfig({
 				'pinia',
 				{
 					// 自定义的自动导入
-					'@/utils/request': ['request'],
+					'@/utils/request': ['uniRequest'],
 				},
 			],
 			dts: 'src/auto-imports.d.ts', // 生成的类型声明文件
@@ -38,8 +36,8 @@ export default defineConfig({
 	],
 	resolve: {
 		alias: {
-			'@': path.resolve(__dirname, './src')
+			'@': path.resolve(__dirname, './src'),
 		},
-		extensions: ['.mjs', '.js', '.ts', '.jsx', '.tsx', '.json', '.vue']
-	}
+		extensions: ['.mjs', '.js', '.ts', '.jsx', '.tsx', '.json', '.vue'],
+	},
 });

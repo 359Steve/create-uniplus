@@ -1,6 +1,6 @@
 # 🌈 uni-preset-vue 模板说明文档
 
-一个基于 **Vue3 + TypeScript + Vite + Pinia + TailwindCSS** 的 `uni-app` 模板，内置多端开发环境配置，支持一键运行微信小程序、H5、App 及各类小程序平台。  
+一个基于 **Vue3 + TypeScript + Vite + Pinia + TailwindCSS** 的 `uni-app` 模板，内置多端开发环境配置，支持一键运行微信小程序、H5、App 及各类小程序平台。
 本模板旨在快速搭建跨端项目，统一前端开发规范，提高开发效率。
 
 ---
@@ -169,7 +169,7 @@ uni-preset-vue/
 
 ## 🧾 License
 
-本项目模板仅供学习与快速开发使用。  
+本项目模板仅供学习与快速开发使用。
 如需商用或二次封装，请保留原作者说明或在适当位置注明出处。
 
 ---

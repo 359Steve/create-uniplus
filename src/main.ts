@@ -1,10 +1,10 @@
-import { createSSRApp } from 'vue';
-import App from './App.vue';
-import uviewPlus from '@/uni_modules/uview-plus'
-import { createPinia } from 'pinia'
-import { addCollection } from '@iconify/vue';
-import riIcon from '@iconify-json/ri/icons.json';
 import mdiIcon from '@iconify-json/mdi/icons.json';
+import riIcon from '@iconify-json/ri/icons.json';
+import { addCollection } from '@iconify/vue';
+import { createPinia } from 'pinia';
+import { createSSRApp } from 'vue';
+import uviewPlus from '@/uni_modules/uview-plus';
+import App from './App.vue';
 
 addCollection(riIcon);
 addCollection(mdiIcon);
@@ -17,6 +17,6 @@ export function createApp() {
 	app.use(uviewPlus);
 
 	return {
-		app
+		app,
 	};
 }

@@ -1,21 +1,21 @@
 {
 	"extends": "@vue/tsconfig/tsconfig.json",
 	"compilerOptions": {
-		"sourceMap": true,
+		"lib": [
+			"esnext",
+			"dom"
+		],
 		"baseUrl": ".",
 		"paths": {
 			"@/*": [
 				"./src/*"
 			]
 		},
-		"lib": [
-			"esnext",
-			"dom"
-		],
 		"types": [
 			"@dcloudio/types"
 		],
-		"verbatimModuleSyntax": true,
+		"sourceMap": true,
+		"verbatimModuleSyntax": false
 	},
 	"include": [
 		"src/**/*.ts",
