@@ -3,14 +3,7 @@
 		{
 			"path": "pages/index/index",
 			"style": {
-				"navigationBarTitleText": "uni-app",
-				"navigationStyle": "custom"
-			}
-		},
-		{
-			"path": "pages/equipmentFaultReport/index",
-			"style": {
-				"navigationBarTitleText": "设备故障报修"
+				"navigationBarTitleText": "UniappPlus"
 			}
 		}
 	],
@@ -19,5 +12,11 @@
 		"navigationBarTitleText": "uni-app",
 		"navigationBarBackgroundColor": "#F8F8F8",
 		"backgroundColor": "#F8F8F8"
+	},
+	"tabBar": {
+		"color": "#000000",
+		"selectedColor": "#007AFF",
+		"borderStyle": "black",
+		"backgroundColor": "#ffffff"
 	}
 }
