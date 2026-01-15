@@ -3,32 +3,12 @@
 
 <head>
 	<meta charset="UTF-8" />
-	<script src="./src/static/js/map.config.js"></script>
 	<script>
 		var coverSupport = 'CSS' in window && typeof CSS.supports === 'function' && (CSS.supports('top: env(a)') ||
 			CSS.supports('top: constant(a)'))
 		document.write(
 			'<meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0' +
 			(coverSupport ? ', viewport-fit=cover' : '') + '" />')
-	</script>
-	<script type="text/javascript" defer>
-		// 判断环境
-		const isDev = '%VITE_APP_ENV%' === 'development';
-		let url, appKey, appSecret;
-		// 根据环境加载不通的地图依赖
-		if (isDev) {
-			url = devMapConfig.url
-			appKey = devMapConfig.appKey
-			appSecret = devMapConfig.appSecret
-			document.write(`<script type="text/javascript" id="mapScript" src="${url}/BNMap/2BNMap.umd.js?appSecret=${appSecret}&appkey=${appKey}"><\/script>`);
-			document.write(`<link href="${url}/BNMap/style.css" rel="stylesheet">`);
-		} else {
-			url = prodMapConfig.url
-			appKey = prodMapConfig.appKey
-			appSecret = prodMapConfig.appSecret
-			document.write(`<script type="text/javascript" id="mapScript" src="${url}/BNMap/2BNMap.umd.js?appSecret=${appSecret}&appkey=${appKey}"><\/script>`);
-			document.write(`<link href="${url}/BNMap/style.css" rel="stylesheet">`);
-		}
 	</script>
 	<title></title>
 	<!--preload-links-->
